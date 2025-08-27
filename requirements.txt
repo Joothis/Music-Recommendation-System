@@ -1,0 +1,7 @@
+requests
+pandas
+spotipy
+scikit-learn
+python-dotenv
+Flask
+Flask-Cors
